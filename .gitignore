@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Envs
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.csv
+/data/
+/data/*
+!/data/.gitkeep
+Python
+pycache/ *.pyc
+
+Notebooks
+.ipynb_checkpoints/
+
+Envs
+.venv/ venv/
+
+IDE
+.vscode/ .idea/
+
+Data
+.csv /data/ /data/ !/data/.gitkeep
