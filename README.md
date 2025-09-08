@@ -11,7 +11,7 @@
 ### Описание проекта    
 Угадать загаданное компьютером число за минимальное число попыток.
 #
-Ссылка на архив - https://drive.google.com/file/d/1YpnpvyaUv-aUApyUpPAtoRyb-VAWWTDE/view?usp=sharing 
+Ссылка на архив - https://drive.google.com/file/d/1WLSnsU97qksuYrYXUOwp1J2aaKx1nKn_/view?usp=sharinggit
 
 :arrow_up:[к оглавлению](_)
 
